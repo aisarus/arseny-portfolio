@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { CSSProperties } from "react";
 
-import { ExternalLink, Reveal, Shell, Tag } from "./primitives";
+import { Reveal, Shell, Tag } from "./primitives";
 import { SignalField } from "./signal-field";
 import { useStaticMode } from "./effects";
 
@@ -35,7 +35,7 @@ export function CaseBotforge() {
 
         <div className="mt-8 grid gap-8 lg:grid-cols-2">
           <p className="border-l border-signal pl-4 text-sm leading-relaxed text-foreground/75"><span className="label-mono mb-3 block">Inspected layer / {current?.label}</span>{current?.body}</p>
-          <div className="space-y-6"><p className="text-lg leading-relaxed sm:text-xl">Security hardening is part of the build, not an appendix. A client-side “master / god mode” authorization bypass was identified and removed, a tracked <code className="font-mono text-[0.9em]">.env</code> file was taken out of the repository, and the remaining secret-management work is documented rather than quietly closed.</p><div className="border border-warn/50 p-6"><p className="label-mono text-warn">Current limitations</p><p className="mt-3 text-sm leading-relaxed text-foreground/80">Client-side AES with a passphrase that ships inside the JavaScript bundle is obfuscation, not confidentiality. This is a working multi-service prototype, and it is described as one.</p></div><ExternalLink href="https://github.com/aisarus/ai-employee-forge">ai-employee-forge</ExternalLink></div>
+          <div className="space-y-6"><p className="text-lg leading-relaxed sm:text-xl">Security hardening is part of the build, not an appendix. A client-side “master / god mode” authorization bypass was identified and removed, a tracked <code className="font-mono text-[0.9em]">.env</code> file was taken out of the repository, and the remaining secret-management work is documented rather than quietly closed.</p><div className="border border-warn/50 p-6"><p className="label-mono text-warn">Current limitations</p><p className="mt-3 text-sm leading-relaxed text-foreground/80">Client-side AES with a passphrase that ships inside the JavaScript bundle is obfuscation, not confidentiality. This is a working multi-service prototype, and it is described as one.</p></div></div>
         </div>
       </Shell>
     </section>

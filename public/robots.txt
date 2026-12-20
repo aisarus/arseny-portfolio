@@ -7,4 +7,4 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
-Sitemap: https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/sitemap.xml
+Sitemap: https://arseny-portfolio.vercel.app/sitemap.xml

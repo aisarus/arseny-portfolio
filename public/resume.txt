@@ -2,8 +2,8 @@ ARSENIY PEREL
 AI PRODUCT BUILDER | AI AUTOMATION | RAPID PROTOTYPING
 Ramat Gan, Israel
 Email: arielperseny@gmail.com
-Portfolio: https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/
-CV PDF: https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/cv.pdf
+Portfolio: https://arseny-portfolio.vercel.app/
+CV PDF: https://arseny-portfolio.vercel.app/cv.pdf
 LinkedIn: https://www.linkedin.com/in/%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BB%D1%8C-68a21132b/
 GitHub: https://github.com/aisarus
 
@@ -17,7 +17,7 @@ Autonomous operator architecture: goal → acceptance contract → strategy → 
 Lamdan — https://github.com/aisarus/syllabus-to-os
 Source-linked academic workspace prototype for reviewable AI-assisted study materials, provenance, persistence, rollback/cancellation and multilingual workflows.
 
-BotForge — https://github.com/aisarus/ai-employee-forge
+BotForge
 AI SaaS prototype developed toward real integrations using Supabase auth/Postgres/RLS, Deno Edge Functions, Telegram Bot API and BYOK AI. Prototype, not represented as production-ready.
 
 CORE CAPABILITIES

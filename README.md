@@ -1,6 +1,6 @@
 # Arseniy Perel — AI Product Builder Portfolio
 
-**Live site:** [arseny-portfolio-aisarus-projects-37ae3e37.vercel.app](https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app)
+**Live site:** [arseny-portfolio.vercel.app](https://arseny-portfolio.vercel.app)
 
 Interactive portfolio for **Arseniy Perel**, an AI-native Product Builder focused on AI automation, rapid prototyping, system design, debugging and evidence-driven delivery.
 
@@ -18,12 +18,12 @@ A local autonomous development operator built around acceptance contracts, capab
 ### [Lamdan](https://github.com/aisarus/syllabus-to-os)
 An AI-first academic workspace for source-linked study material, reviewable generated content and reliability-oriented local workflows.
 
-### [BotForge](https://github.com/aisarus/ai-employee-forge)
+### BotForge
 A Telegram automation / SaaS prototype using React/TypeScript, Supabase, Edge Functions and real integration paths, including documented security hardening.
 
 ### Lab
-- [TWIN](https://github.com/aisarus/Twin) — deterministic CSS/SVG motion timeline.
-- [Djbrain](https://github.com/aisarus/Djbrain) — interactive Three.js procedural visualization.
+- TWIN — deterministic CSS/SVG motion timeline.
+- [Djbrain](https://djbrain.vercel.app) — interactive Three.js procedural visualization.
 - TRI·TFM — ongoing proposer / critic / verifier and prompt-optimization experiments.
 - WhatsApp Receptionist — prototype architecture for QR-linked sessions, inbound handling, AI/autoresponder decisions and outbound replies.
 
@@ -52,9 +52,9 @@ bun run build
 
 ## CV
 
-- [Download one-page PDF](https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/cv.pdf)
-- [View web CV](https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/cv)
-- [Plain-text resume](https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/resume.txt)
+- [Download one-page PDF](https://arseny-portfolio.vercel.app/cv.pdf)
+- [View web CV](https://arseny-portfolio.vercel.app/cv)
+- [Plain-text resume](https://arseny-portfolio.vercel.app/resume.txt)
 
 ## Contact
 

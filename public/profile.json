@@ -1,9 +1,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/#person",
+  "@id": "https://arseny-portfolio.vercel.app/#person",
   "name": "Arseniy Perel",
-  "url": "https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/",
+  "url": "https://arseny-portfolio.vercel.app/",
   "email": "mailto:arielperseny@gmail.com",
   "jobTitle": "AI Product Builder",
   "description": "AI-native product builder in Ramat Gan, Israel focused on AI automation, rapid prototyping, agent workflows, debugging and verifiable delivery.",
@@ -43,8 +43,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "name": "BotForge",
-      "codeRepository": "https://github.com/aisarus/ai-employee-forge"
+      "name": "BotForge"
     }
   ]
 }

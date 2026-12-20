@@ -4,8 +4,8 @@ import type { ReactNode } from "react";
 const TITLE = "Arseniy Perel — CV | AI Product Builder";
 const DESCRIPTION =
   "CV of Arseniy Perel: AI Product Builder focused on AI automation, rapid prototyping, agent workflows, debugging and verifiable delivery in Israel.";
-const CANONICAL = "https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/cv";
-const OG_IMAGE = "https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/og-card.png";
+const CANONICAL = "https://arseny-portfolio.vercel.app/cv";
+const OG_IMAGE = "https://arseny-portfolio.vercel.app/og-card.png";
 const LINKEDIN =
   "https://www.linkedin.com/in/%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BB%D1%8C-68a21132b/";
 
@@ -46,7 +46,7 @@ function Project({
 }: {
   name: string;
   subtitle: string;
-  url: string;
+  url?: string;
   points: string[];
 }) {
   return (
@@ -55,10 +55,15 @@ function Project({
         {name} <span className="font-normal text-muted-foreground">— {subtitle}</span>
       </h3>
       <p className="mt-0.5 text-[12.5px] text-muted-foreground">
-        Product Owner / AI-native Builder · 2026 ·{" "}
-        <a href={url} target="_blank" rel="noreferrer noopener" className="underline underline-offset-2">
-          {url.replace("https://", "")}
-        </a>
+        Product Owner / AI-native Builder · 2026
+        {url ? (
+          <>
+            {" · "}
+            <a href={url} target="_blank" rel="noreferrer noopener" className="underline underline-offset-2">
+              {url.replace("https://", "")}
+            </a>
+          </>
+        ) : null}
       </p>
       <ul className="mt-1.5 list-disc space-y-1 pl-5 text-[13px] leading-relaxed">
         {points.map((point) => <li key={point}>{point}</li>)}
@@ -103,7 +108,7 @@ function CvPage() {
             <a href="mailto:arielperseny@gmail.com" className="underline underline-offset-2 hover:text-foreground">Email</a><span>·</span>
             <a href={LINKEDIN} target="_blank" rel="noreferrer noopener" className="underline underline-offset-2 hover:text-foreground">LinkedIn</a><span>·</span>
             <a href="https://github.com/aisarus" target="_blank" rel="noreferrer noopener" className="underline underline-offset-2 hover:text-foreground">GitHub</a><span>·</span>
-            <a href="https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app" className="underline underline-offset-2 hover:text-foreground">Portfolio</a>
+            <a href="https://arseny-portfolio.vercel.app" className="underline underline-offset-2 hover:text-foreground">Portfolio</a>
           </address>
         </header>
 
@@ -135,7 +140,6 @@ function CvPage() {
           <Project
             name="BotForge"
             subtitle="AI Telegram Automation SaaS Prototype"
-            url="https://github.com/aisarus/ai-employee-forge"
             points={[
               "Expanded a generated SaaS concept into a real integration stack using React/TypeScript, Supabase Auth, PostgreSQL/RLS, Deno Edge Functions, Telegram Bot API, conversation history and BYOK model access.",
               "Used repository/security review to separate convincing UI simulation from backend behavior and removed a client-side authorization bypass rather than hiding it.",

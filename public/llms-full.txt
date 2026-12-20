@@ -18,7 +18,7 @@ Aegis explores a local autonomous operator architecture where the model is one w
 Lamdan is a source-linked academic workspace prototype. Its core product question is how generated study material can remain useful without pretending that generation is authoritative. The project moved toward reviewable drafts, source provenance, durable persistence, rollback/cancellation and multilingual study workflows. Source: https://github.com/aisarus/syllabus-to-os
 
 ### BotForge
-BotForge began as an AI SaaS prototype and was pushed toward real integration boundaries: Supabase authentication and Postgres/RLS, Deno edge functions, Telegram Bot API connectivity, BYOK AI and operational history. It remains prototype work rather than a production-ready security claim. Source: https://github.com/aisarus/ai-employee-forge
+BotForge began as an AI SaaS prototype and was pushed toward real integration boundaries: Supabase authentication and Postgres/RLS, Deno edge functions, Telegram Bot API connectivity, BYOK AI and operational history. It remains prototype work rather than a production-ready security claim. Source is private.
 
 ### Additional prototypes
 TWIN is a deterministic CSS/SVG scroll-film experiment. Djbrain is an interactive Three.js procedural brain visualization. A WhatsApp receptionist prototype explored QR-linked sessions, inbound handling, AI/autoresponder decisions, outbound replies and operational issues such as reconnects and duplicate messages.
@@ -31,7 +31,7 @@ Languages: Russian native; English professional working proficiency; Hebrew deve
 
 ## Contact
 Email: arielperseny@gmail.com
-Portfolio: https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/
-CV PDF: https://arseny-portfolio-aisarus-projects-37ae3e37.vercel.app/cv.pdf
+Portfolio: https://arseny-portfolio.vercel.app/
+CV PDF: https://arseny-portfolio.vercel.app/cv.pdf
 LinkedIn: https://www.linkedin.com/in/%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BB%D1%8C-68a21132b/
 GitHub: https://github.com/aisarus
