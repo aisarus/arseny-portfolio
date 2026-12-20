@@ -42,11 +42,13 @@ function Project({
   name,
   subtitle,
   url,
+  role = "Product owner, AI-assisted build",
   points,
 }: {
   name: string;
   subtitle: string;
   url?: string;
+  role?: string;
   points: string[];
 }) {
   return (
@@ -55,7 +57,7 @@ function Project({
         {name} <span className="font-normal text-muted-foreground">— {subtitle}</span>
       </h3>
       <p className="mt-0.5 text-[12.5px] text-muted-foreground">
-        Product Owner / AI-native Builder · 2026
+        {role} · 2026
         {url ? (
           <>
             {" · "}
@@ -114,42 +116,42 @@ function CvPage() {
 
         <Section title="Profile">
           <p className="text-[13.5px] leading-relaxed">
-            AI-native product builder focused on turning ambiguous product and business problems into working, verifiable systems. Strongest at product definition, task decomposition, agent orchestration, rapid prototyping, implementation oversight, failure diagnosis and evidence-based iteration. Most implementation work is AI-assisted; ownership is in the constraints, architecture, review, diagnosis and verification.
+            I turn a user's need into a working tool by directing AI coding agents, then check the result before anyone relies on it. Most of the code is written with AI. My part is defining the need, the architecture, the tests and finding what broke.
           </p>
         </Section>
 
         <Section title="Selected Projects">
           <Project
+            name="Rujarvis"
+            subtitle="Lecture notes for students who study in a foreign language"
+            url="https://github.com/aisarus/Rujarvis"
+            points={[
+              "Records a lecture in the room or on Zoom, transcribes it on the student's own computer and writes notes in their language, keeping the lecturer's terms.",
+              "In regular use by me and one other student.",
+              "After the AI changed symbols and numbers in a summary, added a check against the lecture itself; each correction is marked with its time in the recording.",
+            ]}
+          />
+          <Project
             name="Aegis"
-            subtitle="Autonomous AI Development Operator"
+            subtitle="Team project, Agentic AI Security Hackathon, December 2026"
+            role="Shared code, network isolation, transfer checks (with the captain), measurements"
+            points={[
+              "Protects an AI bank teller from malicious instructions and unauthorized actions with seven separate layers. The model only proposes an action; the layers decide.",
+            ]}
+          />
+          <Project
+            name="Aegis Operator"
+            subtitle="Controlled runs of AI coding agents (a separate project)"
             url="https://github.com/aisarus/aegis-operator"
             points={[
-              "Designed an experimental operator that compiles vague goals into acceptance contracts and jobs, routes work by capability, collects evidence, rejects bad results and replans instead of blindly retrying.",
-              "Diagnosed live failures around session lifecycle, false quota attribution, loop-detection interference, stale state and concurrency/resource isolation; the public snapshot includes representative source and regression tests.",
-            ]}
-          />
-          <Project
-            name="Lamdan"
-            subtitle="AI-first Academic Content Workspace"
-            url="https://github.com/aisarus/syllabus-to-os"
-            points={[
-              "Directed an AI study prototype toward a source-linked multilingual workspace with reviewable generated material, syllabus workflows, durable persistence, backup/rollback and browser E2E coverage.",
-              "Kept claims bounded by evidence: OCR quality and educational outcomes are not presented as validated where suitable evaluation data was unavailable.",
-            ]}
-          />
-          <Project
-            name="BotForge"
-            subtitle="AI Telegram Automation SaaS Prototype"
-            points={[
-              "Expanded a generated SaaS concept into a real integration stack using React/TypeScript, Supabase Auth, PostgreSQL/RLS, Deno Edge Functions, Telegram Bot API, conversation history and BYOK model access.",
-              "Used repository/security review to separate convincing UI simulation from backend behavior and removed a client-side authorization bypass rather than hiding it.",
+              "Turns a goal into acceptance criteria and tasks, collects evidence and rejects results that did not pass a check.",
             ]}
           />
         </Section>
 
-        <Section title="Core Capabilities">
+        <Section title="Tools">
           <p className="text-[13px] leading-relaxed">
-            <strong>AI-native delivery:</strong> coding-agent workflows, prompt/contract design, implementation review, failure diagnosis, corrective iteration. <strong>Product &amp; systems:</strong> requirements, acceptance criteria, guardrails, human-in-the-loop workflows, cost/capability trade-offs, incident analysis. <strong>Technical exposure:</strong> Git/GitHub, React/TypeScript, JavaScript/Node.js, Electron, Vite, Tailwind, Supabase, PostgreSQL/RLS concepts, Edge Functions, REST/webhooks, Telegram Bot API, Python/FastAPI exposure, Three.js.
+            <strong>Daily:</strong> Claude Code, Codex, Git, GitHub, Obsidian. <strong>In projects, with AI assistance:</strong> Lovable, TypeScript, Python, Electron, Supabase, Docker, Telegram Bot API.
           </p>
         </Section>
 
@@ -157,12 +159,13 @@ function CvPage() {
           <div className="space-y-2 text-[13px] leading-relaxed">
             <p><strong>Shifka / Wix — Operations &amp; Logistics</strong> · Nov 2024–Mar 2025 — recurring workplace logistics, distribution, supplies, ordering and time-sensitive daily routines in a large office environment.</p>
             <p><strong>Israel Defense Forces — Education NCO / Mashak Hinukh</strong> · 2023–Aug 2024 — educational and organizational role coordinating activities and working directly with soldiers and staff.</p>
+            <p><strong>Earlier</strong> — television actor, voice actor and English teacher.</p>
           </div>
         </Section>
 
         <Section title="Education & Languages">
           <p className="text-[13px] leading-relaxed">
-            <strong>Bar-Ilan University</strong> — Incoming B.A. student, Multidisciplinary Social Sciences, Hi-Tech Track (2026); Mechinat Olim completed 2026. <strong>Languages:</strong> Russian — Native; English — Professional working proficiency; Hebrew — Working / academic proficiency.
+            <strong>Bar-Ilan University</strong> — Mechinat Olim, completed 2026. Started a B.A. in Multidisciplinary Social Sciences, Hi-Tech Track, in 2026 (first semester). <strong>Languages:</strong> Russian — native; English — fluent; Hebrew — working level.
           </p>
         </Section>
       </div>

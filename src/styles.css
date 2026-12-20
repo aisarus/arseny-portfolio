@@ -1016,7 +1016,13 @@ html[data-fx="off"] .failure-ghost { display: none; }
     text-underline-offset: 2px;
   }
 
+  main {
+    min-height: 0 !important;
+    background: #fff !important;
+  }
+
   .cv-section {
+    margin-top: 1.1rem !important;
     break-inside: avoid-page;
   }
 }

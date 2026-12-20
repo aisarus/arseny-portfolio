@@ -25,7 +25,7 @@ TWIN is a deterministic CSS/SVG scroll-film experiment. Djbrain is an interactiv
 
 ## Background
 Location: Ramat Gan, Israel.
-Education: incoming B.A. student at Bar-Ilan University, Multidisciplinary Social Sciences, High-Tech Track; completed Bar-Ilan Mechinat Olim in 2026.
+Education: started a B.A. at Bar-Ilan University in 2026 (Multidisciplinary Social Sciences, High-Tech Track); completed Bar-Ilan Mechinat Olim in 2026.
 Experience: Education NCO in the Israel Defense Forces (2023–Aug 2024); logistics/operations work at Shifka/Wix (Nov 2024–Mar 2025); earlier English tutoring experience.
 Languages: Russian native; English professional working proficiency; Hebrew developing for academic/work use.
 

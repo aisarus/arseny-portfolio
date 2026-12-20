@@ -8,20 +8,21 @@ LinkedIn: https://www.linkedin.com/in/%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D0%B9
 GitHub: https://github.com/aisarus
 
 PROFILE
-AI-native product builder focused on turning ambiguous ideas into working, verifiable systems using AI-assisted development. Strengths include product definition, requirements and acceptance criteria, workflow decomposition, agent orchestration, API integrations, prompt/workflow design, debugging, evidence-based verification and rapid iteration.
+I turn a user's need into a working tool by directing AI coding agents, then check the result before anyone relies on it. Most of the code is written with AI. My part is defining the need, the architecture, the tests and finding what broke.
 
 SELECTED PROJECTS
+Rujarvis — https://github.com/aisarus/Rujarvis
+Lecture notes for students who study in a foreign language. Records a lecture in the room or on Zoom, transcribes it on the student's own computer and writes notes in their language. In regular use by me and one other student. Numbers and formulas are checked against the lecture, and each correction is marked with its time in the recording.
+
+Aegis — team project, Agentic AI Security Hackathon, December 2026
+Protects an AI bank teller from malicious instructions and unauthorized actions with seven separate layers. My areas: shared code, network isolation, transfer checks (with the captain), measurements.
+
 Aegis Operator — https://github.com/aisarus/aegis-operator
-Autonomous operator architecture: goal → acceptance contract → strategy → jobs → worker routing → evidence → replanning → owner review. Focus on deterministic boundaries, failure diagnosis and verification rather than trusting model-completion claims.
+A separate project: controlled runs of AI coding agents. Turns a goal into acceptance criteria and tasks, collects evidence and rejects results that did not pass a check.
 
-Lamdan — https://github.com/aisarus/syllabus-to-os
-Source-linked academic workspace prototype for reviewable AI-assisted study materials, provenance, persistence, rollback/cancellation and multilingual workflows.
-
-BotForge
-AI SaaS prototype developed toward real integrations using Supabase auth/Postgres/RLS, Deno Edge Functions, Telegram Bot API and BYOK AI. Prototype, not represented as production-ready.
-
-CORE CAPABILITIES
-AI automation; AI-assisted product development; rapid prototyping; agent workflows; prompt engineering; API integrations; requirements decomposition; debugging; QA and verification; Git/GitHub; React/TypeScript exposure; Python basics; product communication.
+TOOLS
+Daily: Claude Code, Codex, Git, GitHub, Obsidian.
+In projects, with AI assistance: Lovable, TypeScript, Python, Electron, Supabase, Docker, Telegram Bot API.
 
 EXPERIENCE
 Shifka / Wix — Logistics & Operations, Nov 2024–Mar 2025
@@ -30,11 +31,13 @@ Coordinated recurring distribution and operational tasks in a large workplace en
 Israel Defense Forces — Education NCO, 2023–Aug 2024
 Instruction, coordination and communication work in an IDF education role.
 
+Earlier — television actor, voice actor and English teacher.
+
 EDUCATION
-Bar-Ilan University — Incoming B.A. student, Multidisciplinary Social Sciences, High-Tech Track — 2026
+Bar-Ilan University — started a B.A. in Multidisciplinary Social Sciences, High-Tech Track, in 2026 (first semester)
 Bar-Ilan University — Mechinat Olim — completed 2026
 
 LANGUAGES
 Russian — native
-English — professional working proficiency
-Hebrew — developing academic/work proficiency
+English — fluent
+Hebrew — working level

@@ -4,7 +4,7 @@
 
 Primary professional areas: AI automation, rapid prototyping, agent workflows, AI implementation, API integrations, prompt/workflow design, debugging, verification and product delivery.
 
-Current status: incoming B.A. student at Bar-Ilan University, Multidisciplinary Social Sciences, High-Tech Track. Open to junior, student, part-time and project roles in Israel or remote where practical product building and AI automation matter more than traditional line-by-line software engineering credentials.
+Current status: started a B.A. at Bar-Ilan University in 2026 (Multidisciplinary Social Sciences, High-Tech Track). Open to junior, student, part-time and project roles in Israel or remote where practical product building and AI automation matter more than traditional line-by-line software engineering credentials.
 
 ## Primary pages
 - Portfolio: https://arseny-portfolio.vercel.app/
